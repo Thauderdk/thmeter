@@ -9,7 +9,7 @@ Live DPS meter and "Get Stronger" coach for **AION 2** on Windows.
 It is a single file with nothing to install. Put `THMeter.exe` in a folder you own, such as your Desktop or Documents, and double-click it.
 
 > **Windows warning:** The first time, Windows may say "Windows protected your PC" because the app is not signed.
-> Click **More info** → **Run anyway**.
+> Click **More info** → **Run anyway**. You only see this once: updates are installed by the app itself and do not trigger the warning.
 
 ## Features
 

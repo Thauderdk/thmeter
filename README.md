@@ -15,8 +15,8 @@ It is a single file with nothing to install. Put `THMeter.exe` in a folder you o
 
 - **Live DPS:** your damage and your party's, live and as an overlay on top of the game. The overlay resets itself after combat.
 - **Get Stronger:** your character compared with the current meta build, step by step. It covers gear, soul binding lines, Daevanion and skills.
-- **Soul binding verdict:** after a reroll, the app tells you at once whether to **KEEP** it or **ROLL AGAIN**.
-- **Progress:** the app notices when you got stronger and records it.
+- **Soul binding:** shows which lines to keep and which to reroll, and updates as soon as you change a line in the game.
+- **HP / MP:** your HP and MP live, plus a reading every 30 seconds of a fight, so you can see whether your rotation runs out of mana.
 - **Game update warning:** if a game patch may have made the numbers wrong, the app tells you.
 
 ## Requirements

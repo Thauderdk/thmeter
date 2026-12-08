@@ -1,40 +1,46 @@
 # TH Meter
 
-Live DPS-meter og "bliv stærkere"-coach til **AION 2** på Windows.
+Live DPS meter and "Get Stronger" coach for **AION 2** on Windows.
 
 ## ⬇️ Download
 
-**[Hent den nyeste THMeter.exe](https://github.com/Thauderdk/thmeter/releases/latest/download/THMeter.exe)**
+**[Download the latest THMeter.exe](https://github.com/Thauderdk/thmeter/releases/latest/download/THMeter.exe)**
 
-Du får kun én fil, og der er ikke noget at installere. Læg `THMeter.exe` et sted, du selv ejer, fx på skrivebordet eller i Dokumenter, og dobbeltklik på den.
+It is a single file with nothing to install. Put `THMeter.exe` in a folder you own, such as your Desktop or Documents, and double-click it.
 
-> **Windows-advarsel:** Første gang viser Windows måske "Windows beskyttede din pc", fordi appen ikke er signeret.
-> Klik **Flere oplysninger** → **Kør alligevel**.
+> **Windows warning:** The first time, Windows may say "Windows protected your PC" because the app is not signed.
+> Click **More info** → **Run anyway**.
 
-## Det kan den
+## Features
 
-- **Live DPS:** din og gruppens skade, live og som overlay oven på spillet. Overlayet nulstilles selv efter kamp.
-- **Get Stronger:** din karakter holdt op mod den aktuelle meta-build, trin for trin. Den viser gear, soul binding-linjer, Daevanion og skills.
-- **Soul binding-dom:** når du rerolle, siger appen med det samme **KEEP** eller **ROLL AGAIN**.
-- **Fremskridt:** appen opdager selv, når du er blevet stærkere, og gemmer det.
-- **Advarsel ved spilopdateringer:** hvis spillet bliver patchet og tallene måske er forkerte, får du besked.
+- **Live DPS:** your damage and your party's, live and as an overlay on top of the game. The overlay resets itself after combat.
+- **Get Stronger:** your character compared with the current meta build, step by step. It covers gear, soul binding lines, Daevanion and skills.
+- **Soul binding verdict:** after a reroll, the app tells you at once whether to **KEEP** it or **ROLL AGAIN**.
+- **Progress:** the app notices when you got stronger and records it.
+- **Game update warning:** if a game patch may have made the numbers wrong, the app tells you.
 
-## Krav
+## Requirements
 
-- Windows 10 eller 11 (64-bit).
-- Den gratis **[Npcap](https://npcap.com/#download)**-driver. Sæt flueben i **"WinPcap API-compatible mode"** under installationen.
-- Start TH Meter, og log så ind i AION 2. Karakteren bliver fundet automatisk.
+- Windows 10 or 11 (64-bit).
+- The free **[Npcap](https://npcap.com/#download)** driver. Tick **"WinPcap API-compatible mode"** when you install it.
+- Start TH Meter, then log in to AION 2. Your character is detected automatically.
 
-## Opdateringer
+## Updates
 
-TH Meter opdaterer sig selv. Den tjekker her for nye versioner ved start og hver 6. time. Hver fil kontrolleres med en checksum, før den bliver installeret, og den nye version starter næste gang du åbner appen. Du kan også klikke **Restart now**. Funktionen kan slås fra under *Settings → TH Meter updates*.
+TH Meter updates itself:
 
-## Dine data
+- It checks this page for a new version when it starts and every 6 hours.
+- Each download is verified against its checksum before it is installed.
+- The new version starts the next time you open the app. You can also click **Restart now**.
 
-Alt bliver på din egen pc, i `%LocalAppData%\THMeter`. Exe-filen indeholder ingen personlige data, så du trygt kan dele den.
+You can turn this off under *Settings → TH Meter updates*.
 
-## Vigtigt
+## Your data
 
-TH Meter læser spillets netværkstrafik passivt via Npcap. Intet bliver sendt til eller ændret i spillet. At læse spillets trafik kan alligevel være i strid med spillets brugsvilkår, så **brug den på eget ansvar**.
+All your data stays on your own PC, in `%LocalAppData%\THMeter`. The exe contains no personal data, so it is safe to share.
 
-Dette repository indeholder kun udgivelserne. Licenser for den open source-kode, som TH Meter bygger på, står i [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+## Important
+
+TH Meter reads the game's network traffic passively through Npcap. Nothing is sent to the game or changed in it. Reading the game's traffic may still break the game's terms of service, so **use it at your own risk**.
+
+This repository contains only the releases. License notices for the open-source components are included in the app (Settings).
